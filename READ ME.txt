@@ -1,0 +1,45 @@
+Read Me File:
+####################################################
+Overview:
+---------------------------------------------------
+This project investigates object recognition, a core problem in computer vision and machine learning.
+I aim to classify images into 100 object categories, each containing 500 training images and 100 testing images.
+
+Dataset:
+---------------------------------------------------
+- 100 categories of objects
+
+- 500 training images per category
+
+- 100 testing images per category
+
+- Total: 50,000 training images and 10,000 testing images
+
+- Each image contains a single object.
+
+Method 1: (HOG) + Support Vector Machines(SVM)
+----------------------------------------------------
+- Pre-process images (resize, grayscale).
+
+- Extract HOG features to capture shape and edge information.
+
+- Train a Support Vector Machine (linear kernel) on the extracted features.
+
+- Predict labels for testing images.
+
+
+Method 2: Convolutional Neural Network (CNN)
+-----------------------------------------------------
+- Construct a CNN architecture with convolutional, pooling, and fully connected layers.
+
+- Train the network directly on raw images.
+
+- Use data augmentation (e.g., flipping, rotation) to improve generalization.
+
+- Predict labels for testing images.
+
+
+#####################################################
+Name: Chung Yan Chan
+University: Swansea University
+Contract:chungyan02@gmail.com
